@@ -30,7 +30,7 @@ function renderTheaterMap({ highlight = [], routes = [], title = "WWI Middle Eas
     routeSvg.push(`
       <path d="M 342 238 L 342 274 L 352 330 L 384 398 L 432 472"
             fill="none" stroke="#8f262a" stroke-width="3" stroke-dasharray="6,4" opacity="0.9"/>
-      <text x="415" y="418" font-size="10" font-weight="700" fill="#8f262a" transform="rotate(64 415 418)">HEJAZ RAILWAY</text>
+      <text x="362" y="302" font-size="9.5" font-weight="800" fill="#8f262a">HEJAZ RAILWAY</text>
     `);
   }
   if (routes.includes("aqaba_march")) {
@@ -76,6 +76,11 @@ function renderTheaterMap({ highlight = [], routes = [], title = "WWI Middle Eas
     athlit:    { dx: -10, dy: -2, anchor: "end" },
     beirut:    { dx: -10, dy: -4, anchor: "end" },
     aqaba:     { dx: -11, dy: 12, anchor: "end" },
+    wejh:      { dx: -11, dy: 4,  anchor: "end" },
+    yanbu:     { dx: -11, dy: 4,  anchor: "end" },
+    jeddah:    { dx: -11, dy: 4,  anchor: "end" },
+    medina:    { dx: 11,  dy: 2,  anchor: "start" },
+    mecca:     { dx: 11,  dy: 4,  anchor: "start" },
     damascus:  { dx: 11,  dy: 2,  anchor: "start" }
   };
   const showSubs = !compact && hlSet.size <= 5;
@@ -146,9 +151,9 @@ function renderTheaterMap({ highlight = [], routes = [], title = "WWI Middle Eas
 
         <!-- Water & Region Labels -->
         <text x="95" y="218" font-size="12" font-style="italic" fill="#4e6f84" letter-spacing="2">MEDITERRANEAN SEA</text>
-        <text x="275" y="486" font-size="11.5" font-style="italic" fill="#4e6f84" letter-spacing="2.5" transform="rotate(56 275 486)">RED SEA</text>
-        <text x="458" y="340" font-size="11" font-weight="700" fill="#a28b67" letter-spacing="2">SYRIAN DESERT</text>
-        <text x="458" y="440" font-size="11" font-weight="700" fill="#a28b67" letter-spacing="2">NEFUD DESERT</text>
+        <text x="242" y="504" font-size="11.5" font-style="italic" fill="#4e6f84" letter-spacing="2.5" transform="rotate(56 242 504)">RED SEA</text>
+        <text x="458" y="330" font-size="11" font-weight="700" fill="#a28b67" letter-spacing="2">SYRIAN DESERT</text>
+        <text x="470" y="420" font-size="11" font-weight="700" fill="#a28b67" letter-spacing="2">NEFUD DESERT</text>
         <text x="72" y="420" font-size="12" font-weight="700" fill="#9c8868" letter-spacing="2">EGYPT (BRITISH)</text>
         <text x="260" y="95" font-size="12" font-weight="700" fill="#8f262a" opacity="0.6" letter-spacing="2">OTTOMAN EMPIRE</text>
 

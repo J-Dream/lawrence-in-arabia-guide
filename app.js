@@ -50,11 +50,11 @@
 
   function renderPhotoCard(photo) {
     if (!photo) return "";
-    const fitClass = photo.contain ? "contain-fit" : "";
+    const fitClass = photo.cover ? "cover-fit" : "";
     return `
       <div class="photo-card">
         <div class="photo-wrap">
-          <img src="${photo.src}" alt="${photo.alt || photo.caption}" class="${fitClass}" loading="lazy" />
+          <img src="${photo.src}" alt="${photo.alt || photo.caption}" class="${fitClass}" />
           <span class="photo-tag">${photo.tag || "Historical Photograph"}</span>
         </div>
         <div class="photo-caption">
@@ -195,14 +195,53 @@
               ${slide.cards.map(c => `
                 <div class="card accent-${c.accent || 'brass'}">
                   <div class="card-title">${c.title} <span class="card-tag">${c.tag}</span></div>
-                  ${c.photo ? `<div style="height:105px;border-radius:8px;overflow:hidden;position:relative;background:#1e1b18;">
-                    <img src="${c.photo}" alt="${c.title}" style="width:100%;height:100%;object-fit:cover;object-position:center 18%;"/>
+                  ${c.photo ? `<div class="cast-media">
+                    <img src="${c.photo}" alt="${c.title}" />
                     <span class="photo-tag" style="font-size:9px;padding:2px 6px;">Historical Photo</span>
                   </div>` : ""}
                   ${renderBeats(c.beats)}
                 </div>
               `).join("")}
             </div>
+            ${renderCallouts(slide)}
+          </div>
+        </div>
+      `;
+    }
+
+    // 3b. In-Depth Itemized Chapter Event Summary
+    if (slide.layout === "itemized-summary") {
+      const renderEventItem = (ev, i) => `
+        <div class="event-item ${ev.track || 'brass'}">
+          <span class="event-num">${String(i + 1).padStart(2, "0")}</span>
+          <div class="event-body">
+            <span class="event-head">${ev.head}</span>
+            ${ev.text}
+          </div>
+        </div>
+      `;
+
+      const mainBlock = slide.photo
+        ? `
+          <div class="event-split">
+            <div class="event-stack">
+              ${(slide.events || []).map(renderEventItem).join("")}
+            </div>
+            ${renderPhotoCard(slide.photo)}
+          </div>
+        `
+        : `
+          <div class="event-grid">
+            ${(slide.events || []).map(renderEventItem).join("")}
+          </div>
+        `;
+
+      return `
+        <div class="slide-inner">
+          ${headerHtml}
+          <div class="slide-body">
+            ${mainBlock}
+            ${renderStatusRow(slide.statuses)}
             ${renderCallouts(slide)}
           </div>
         </div>

@@ -457,10 +457,30 @@ html, body {
 
 /* ==================== LAYOUT GRIDS ==================== */
 .slide-body {
-  flex: 1;
+  flex: 1 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 11px;
+}
+
+.cover-slide .slide-inner {
+  overflow: hidden;
+  padding: 24px 32px;
+}
+
+.cover-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 28px;
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  align-items: center;
+}
+
+.cover-grid .photo-card {
+  height: 100%;
+  max-height: 100%;
   min-height: 0;
 }
 
@@ -628,23 +648,28 @@ html, body {
   min-height: 210px;
   position: relative;
   overflow: hidden;
-  background: #231f1b;
+  background: #1b1815;
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 6px;
 }
 
 .photo-wrap img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 4px;
+  filter: sepia(8%) contrast(1.03);
+}
+
+.photo-wrap img.cover-fit {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
-  filter: sepia(12%) contrast(1.03);
-}
-
-.photo-wrap img.contain-fit {
-  object-fit: contain;
-  background: #1a1714;
+  object-position: center 22%;
 }
 
 .photo-tag {
@@ -688,17 +713,129 @@ html, body {
 }
 
 .char-media {
-  height: 138px;
+  height: 156px;
   position: relative;
   overflow: hidden;
-  background: #26221d;
+  background: #1d1a17;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
 }
 
 .char-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 18%;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.cast-media {
+  height: 136px;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  background: #1d1a17;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.cast-media img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 3px;
+}
+
+/* ==================== ITEMIZED CHAPTER SUMMARY LAYOUT ==================== */
+.event-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  align-content: start;
+}
+
+.event-item {
+  background: var(--canvas-card);
+  border: 1px solid rgba(28, 25, 23, 0.1);
+  border-left: 4px solid var(--brass);
+  border-radius: 8px;
+  padding: 6.5px 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  box-shadow: 0 2px 6px rgba(28, 25, 23, 0.05);
+}
+
+.event-item.lawrence { border-left-color: var(--c-lawrence); }
+.event-item.prufer { border-left-color: var(--c-prufer); }
+.event-item.aaronsohn { border-left-color: var(--c-aaronsohn); }
+.event-item.yale { border-left-color: var(--c-yale); }
+.event-item.history { border-left-color: var(--c-history); }
+
+.event-num {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+  background: var(--brass);
+}
+
+.event-item.lawrence .event-num { background: var(--c-lawrence); }
+.event-item.prufer .event-num { background: var(--c-prufer); }
+.event-item.aaronsohn .event-num { background: var(--c-aaronsohn); }
+.event-item.yale .event-num { background: var(--c-yale); }
+.event-item.history .event-num { background: var(--c-history); }
+
+.event-body {
+  font-size: 11.4px;
+  line-height: 1.3;
+  color: var(--ink-secondary);
+}
+
+.event-head {
+  font-weight: 800;
+  color: var(--ink-primary);
+  display: block;
+  margin-bottom: 1px;
+  font-size: 11.9px;
+}
+
+.event-split {
+  display: grid;
+  grid-template-columns: 1.5fr 0.85fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.event-split .photo-card {
+  max-height: 415px;
+  min-height: 220px;
+  height: auto;
+}
+
+.event-split .photo-wrap {
+  height: 320px;
+  min-height: 180px;
+  max-height: 345px;
+}
+
+.event-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 
 .char-body {
@@ -742,14 +879,6 @@ html, body {
 .cover-slide::before {
   background: radial-gradient(circle at 75% 30%, rgba(194, 109, 31, 0.24), transparent 55%),
               radial-gradient(circle at 20% 80%, rgba(31, 92, 153, 0.18), transparent 50%);
-}
-
-.cover-grid {
-  display: grid;
-  grid-template-columns: 1.25fr 0.95fr;
-  gap: 28px;
-  flex: 1;
-  align-items: center;
 }
 
 .cover-eyebrow {
