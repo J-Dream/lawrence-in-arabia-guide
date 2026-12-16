@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lawrence in Arabia (v1) — Original Visual Companion (Scott Anderson)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Chrome -->
+    <header class="topbar">
+      <div class="brand">
+        <button class="btn" id="btn-sidebar" title="Toggle Slide Outline (S)">☰</button>
+        <div class="brand-emblem">L</div>
+        <div>
+          <div class="brand-title">Lawrence in Arabia <span style="background:#7f2331;color:#fff;font-family:var(--font-sans);font-size:10.5px;padding:2px 6px;border-radius:4px;vertical-align:middle;margin-left:4px;">v1</span></div>
+          <span class="brand-sub">Scott Anderson (2013) • v1 Original Visual Guide</span>
+        </div>
+      </div>
+
+      <div class="filter-pills" title="Highlight a protagonist's storyline across the deck">
+        <button class="filter-pill" data-track="lawrence"><span class="dot"></span>Lawrence</button>
+        <button class="filter-pill" data-track="prufer"><span class="dot"></span>Prüfer</button>
+        <button class="filter-pill" data-track="aaronsohn"><span class="dot"></span>Aaronsohn</button>
+        <button class="filter-pill" data-track="yale"><span class="dot"></span>Yale</button>
+      </div>
+
+      <div class="topbar-controls">
+        <select id="chapter-select" class="chapter-select" aria-label="Jump to section or chapter"></select>
+        <button class="btn" id="btn-map" title="Open Master Theater Map (M)">🗺 Map</button>
+        <button class="btn" id="btn-timeline" title="Open Parallel Storylines & Intersections (T)">⇄ Threads</button>
+        <button class="btn" id="btn-grid" title="Slide Sorter Grid (G)">⊞ Grid</button>
+        <a class="btn" href="../" style="text-decoration:none;border-color:var(--brass);color:var(--brass-light);" title="Switch to upgraded v2">⇄ v2</a>
+        <button class="btn" id="btn-fullscreen" title="Fullscreen Mode (F)">⛶ Present</button>
+      </div>
+    </header>
+
+    <!-- Main Stage -->
+    <div class="main-area">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <span>Deck Outline</span>
+          <span id="sidebar-filter-status">All Threads</span>
+        </div>
+        <div class="sidebar-list" id="sidebar-list"></div>
+      </aside>
+
+      <main class="stage-wrap">
+        <article class="slide-frame" id="slide-frame" aria-live="polite"></article>
+      </main>
+    </div>
+
+    <!-- Bottom Controls -->
+    <footer class="bottombar">
+      <div class="nav-arrows">
+        <button class="btn" id="btn-prev" title="Previous Slide (←)">← Prev</button>
+        <button class="btn" id="btn-next" title="Next Slide (→ or Space)">Next →</button>
+      </div>
+
+      <div class="progress-track" id="progress-track" title="Click to jump">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div class="slide-counter" id="slide-counter">1 / 1</div>
+    </footer>
+  </div>
+
+  <!-- Modal: Slide Sorter / Master Map / Parallel Timeline -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 id="modal-title">Overview</h2>
+        <button class="btn" id="modal-close">✕ Close (Esc)</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="maps.js"></script>
+  <script src="slides-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
