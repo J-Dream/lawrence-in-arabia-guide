@@ -1,0 +1,80 @@
+﻿{
+    "lawrence_young":  {
+                           "title":  "File:Lawrence of Arabia and Leonard Woollley at Carchemish, c. 1913 (39198987064).jpg",
+                           "source":  "https://commons.wikimedia.org/wiki/File:Lawrence_of_Arabia_and_Leonard_Woollley_at_Carchemish,_c._1913_(39198987064).jpg",
+                           "file":  "assets/photos/lawrence_young.jpg",
+                           "size":  390810
+                       },
+    "auda_abu_tayi":  {
+                          "title":  "File:Auda Abu Tayi - Akaba.jpg",
+                          "source":  "https://commons.wikimedia.org/wiki/File:Auda_Abu_Tayi_-_Akaba.jpg",
+                          "file":  "assets/photos/auda_abu_tayi.jpg",
+                          "size":  96187
+                      },
+    "cairo_1914":  {
+                       "title":  "File:Carriages in front of Shepheard’s Hotel (Cairo, Egypt).jpg",
+                       "source":  "https://commons.wikimedia.org/wiki/File:Carriages_in_front_of_Shepheard%E2%80%99s_Hotel_(Cairo,_Egypt).jpg",
+                       "file":  "assets/photos/cairo_1914.jpg",
+                       "size":  580906
+                   },
+    "mark_sykes":  {
+                       "title":  "File:Leopold Pilichowski - Portrait of Sir Mark Sykes.jpg",
+                       "source":  "https://commons.wikimedia.org/wiki/File:Leopold_Pilichowski_-_Portrait_of_Sir_Mark_Sykes.jpg",
+                       "file":  "assets/photos/mark_sykes.jpg",
+                       "size":  509350
+                   },
+    "faisal_portrait":  {
+                            "title":  "File:1307109799 king-faisal-i-of-iraq-kopiya.jpg",
+                            "source":  "https://commons.wikimedia.org/wiki/File:1307109799_king-faisal-i-of-iraq-kopiya.jpg",
+                            "file":  "assets/photos/faisal_portrait.jpg",
+                            "size":  98672
+                        },
+    "arab_revolt_aqaba":  {
+                              "title":  "File:Lcamel.jpg",
+                              "source":  "https://commons.wikimedia.org/wiki/File:Lcamel.jpg",
+                              "file":  "assets/photos/arab_revolt_aqaba.jpg",
+                              "size":  240704
+                          },
+    "sarah_aaronsohn":  {
+                            "title":  "File:Avshalom Feinberg and Sarah Aaronsohn, 1916.jpeg",
+                            "source":  "https://commons.wikimedia.org/wiki/File:Avshalom_Feinberg_and_Sarah_Aaronsohn,_1916.jpeg",
+                            "file":  "assets/photos/sarah_aaronsohn.jpg",
+                            "size":  25115
+                        },
+    "paris_peace_faisal":  {
+                               "title":  "File:Faisal I of Iraq at Versailles Conference in 1919 (cropped).jpg",
+                               "source":  "https://commons.wikimedia.org/wiki/File:Faisal_I_of_Iraq_at_Versailles_Conference_in_1919_(cropped).jpg",
+                               "file":  "assets/photos/paris_peace_faisal.jpg",
+                               "size":  448725
+                           },
+    "damascus_1918":  {
+                          "title":  "File:T. E. Lawrence Victoria Hotel balcony Damascus October 1918.jpg",
+                          "source":  "https://commons.wikimedia.org/wiki/File:T._E._Lawrence_Victoria_Hotel_balcony_Damascus_October_1918.jpg",
+                          "file":  "assets/photos/damascus_1918.jpg",
+                          "size":  117628
+                      },
+    "lawrence_portrait":  {
+                              "title":  "File:T. E. Lawrence.jpg",
+                              "source":  "https://commons.wikimedia.org/wiki/File:T._E._Lawrence.jpg",
+                              "file":  "assets/photos/lawrence_portrait.jpg",
+                              "size":  330361
+                          },
+    "hussein_mecca":  {
+                          "title":  "File:Hussein bin Ali, Sharif of Mecca.jpg",
+                          "source":  "https://commons.wikimedia.org/wiki/File:Hussein_bin_Ali,_Sharif_of_Mecca.jpg",
+                          "file":  "assets/photos/hussein_mecca.jpg",
+                          "size":  239623
+                      },
+    "suez_canal_ww1":  {
+                           "title":  "File:Australian 17 Bn entraining near the Suez Canal in 1915 (A00581).jpg",
+                           "source":  "https://commons.wikimedia.org/wiki/File:Australian_17_Bn_entraining_near_the_Suez_Canal_in_1915_(A00581).jpg",
+                           "file":  "assets/photos/suez_canal_ww1.jpg",
+                           "size":  166157
+                       },
+    "hejaz_railway":  {
+                          "title":  "File:T E Lawrence and the Arab Revolt 1916 - 1918 Q59615.jpg",
+                          "source":  "https://commons.wikimedia.org/wiki/File:T_E_Lawrence_and_the_Arab_Revolt_1916_-_1918_Q59615.jpg",
+                          "file":  "assets/photos/hejaz_railway.jpg",
+                          "size":  325483
+                      }
+}
